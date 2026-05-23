@@ -21,308 +21,151 @@ export default function LandingPage() {
         borderRadius="rounded"
         contentWidth="mediumSmall"
         sizing="largeSmallSizeLargeTitles"
-        background="floatingGradient"
-        cardStyle="subtle-shadow"
-        primaryButtonStyle="double-inset"
+        background="fluid"
+        cardStyle="glass-elevated"
+        primaryButtonStyle="primary-glow"
         secondaryButtonStyle="glass"
-        headingFontWeight="normal"
+        headingFontWeight="semibold"
     >
       <ReactLenis root>
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
-        {
-          name: "Home",
-          id: "hero",
-        },
-        {
-          name: "About",
-          id: "about",
-        },
-        {
-          name: "Products",
-          id: "products",
-        },
-        {
-          name: "Contact",
-          id: "contact",
-        },
+        { name: "Home", id: "hero" },
+        { name: "About", id: "about" },
+        { name: "Products", id: "products" },
+        { name: "Contact", id: "contact" },
       ]}
       brandName="StyleVogue"
-      button={{
-        text: "Shop Now",
-        href: "#products",
-      }}
+      button={{ text: "Shop Now", href: "#products" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroLogoBillboard
-      background={{
-        variant: "plain",
-      }}
+      background={{ variant: "canvas-reveal" }}
       logoText="StyleVogue"
-      description="Experience unparalleled comfort and style with our premium collection of hand-tailored shirts and versatile trousers."
+      description="Experience refined sophistication with our premium collection of hand-tailored shirts and versatile trousers, designed for a tranquil aesthetic."
       buttons={[
-        {
-          text: "Shop Our Collection",
-          href: "#products",
-        },
-        {
-          text: "Learn More",
-          href: "#about",
-        },
+        { text: "Shop Our Collection", href: "#products" },
+        { text: "Learn More", href: "#about" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/blonde-girl-with-short-blonde-hair-poses-white-suit-by-ladder_8353-5468.jpg"
-      mediaAnimation="slide-up"
+      mediaAnimation="blur-reveal"
       imageAlt="elegant clothing fashion model studio"
     />
   </div>
 
   <div id="about" data-section="about">
       <TextSplitAbout
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       title="Crafted for Excellence"
       description={[
-        "At StyleVogue, we believe that clothing is an extension of character. We use the finest materials to ensure durability, comfort, and unmatched elegance in every stitch.",
-        "Our design process focuses on modern silhouettes that never go out of style, providing you with a wardrobe that is both versatile and sophisticated for any occasion.",
-      ]}
+        "At StyleVogue, we believe in the harmony of character and cloth. Our designs are inspired by the calm precision of modern architecture, utilizing natural materials that breathe and move with you.",        "Our process focuses on subtle silhouettes that provide timeless elegance, ensuring your wardrobe remains a source of effortless confidence in every season."]}
     />
   </div>
 
   <div id="features" data-section="features">
       <FeatureCardTwentyFour
-      animationType="slide-up"
+      animationType="blur-reveal"
       textboxLayout="default"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       features={[
         {
-          id: "f1",
-          title: "Premium Fabrics",
-          author: "Selection",
-          description: "We source only 100% natural cotton and premium blends for maximum comfort and longevity.",
-          tags: [
-            "Cotton",
-            "Durability",
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-white-texture-baby-blanket_169016-36180.jpg",
-          imageAlt: "premium fabric texture detail",
-        },
+          id: "f1",          title: "Organic Textiles",          author: "Natural Source",          description: "Sourced for longevity and soft touch, our materials provide a calm, breathable experience throughout your day.",          tags: ["Cotton", "Sustainable"],
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-white-texture-baby-blanket_169016-36180.jpg",          imageAlt: "premium fabric texture detail"},
         {
-          id: "f2",
-          title: "Tailored Precision",
-          author: "Fit",
-          description: "Every garment is cut and stitched to meet rigorous quality standards for a perfect modern fit.",
-          tags: [
-            "Tailoring",
-            "Quality",
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/hands-creating-clothes-close-up_23-2149007421.jpg",
-          imageAlt: "modern clothing manufacturing process",
-        },
+          id: "f2",          title: "Tailored Precision",          author: "Expert Fit",          description: "Precise cuts meet modern aesthetics, ensuring a fit that feels personalized and intentional.",          tags: ["Tailoring", "Modern"],
+          imageSrc: "http://img.b2bpic.net/free-photo/hands-creating-clothes-close-up_23-2149007421.jpg",          imageAlt: "modern clothing manufacturing process"},
         {
-          id: "f3",
-          title: "Sustainable Practices",
-          author: "Process",
-          description: "We are committed to ethical production, minimizing waste while ensuring fair treatment for all.",
-          tags: [
-            "Ethical",
-            "Sustainable",
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-view-economy-concept_23-2148547914.jpg",
-          imageAlt: "sustainable fashion branding eco",
-        },
+          id: "f3",          title: "Quiet Sustainability",          author: "Responsible",          description: "We prioritize ethical production cycles, minimizing impact while delivering high-quality garments.",          tags: ["Ethical", "Clean"],
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-view-economy-concept_23-2148547914.jpg",          imageAlt: "sustainable fashion branding eco"},
       ]}
       title="Why Choose StyleVogue?"
-      description="Discover the qualities that set our clothing store apart from the rest, from material sourcing to final fit."
+      description="Discover the balanced qualities that set our collection apart, from refined material sourcing to meticulous finishing touches."
     />
   </div>
 
   <div id="products" data-section="products">
       <ProductCardThree
-      animationType="slide-up"
+      animationType="blur-reveal"
       textboxLayout="default"
       gridVariant="three-columns-all-equal-width"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       products={[
         {
-          id: "p1",
-          name: "Classic White Shirt",
-          price: "$89.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/bearded-hipster-unbuttoning-rolling-up-second-sleeve-his-casual-faded-blue-denim-shirt-with-white-walls_346278-938.jpg",
-          imageAlt: "white cotton classic dress shirt",
-        },
+          id: "p1",          name: "Classic White Shirt",          price: "$89.00",          imageSrc: "http://img.b2bpic.net/free-photo/bearded-hipster-unbuttoning-rolling-up-second-sleeve-his-casual-faded-blue-denim-shirt-with-white-walls_346278-938.jpg",          imageAlt: "white cotton classic dress shirt"},
         {
-          id: "p2",
-          name: "Navy Tailored Trouser",
-          price: "$129.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-leaning-metal-pole_23-2148289229.jpg",
-          imageAlt: "dark blue tailored trousers formal",
-        },
+          id: "p2",          name: "Navy Tailored Trouser",          price: "$129.00",          imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-leaning-metal-pole_23-2148289229.jpg",          imageAlt: "dark blue tailored trousers formal"},
         {
-          id: "p3",
-          name: "Slim Fit Linen Shirt",
-          price: "$95.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/two-young-beautiful-smiling-hipster-female-trendy-summer-clothessexy-carefree-women-posing-street-near-white-wall-hat-positive-pure-models-having-fun-sunset_158538-24235.jpg",
-          imageAlt: "slim fit linen dress shirt",
-        },
-        {
-          id: "p4",
-          name: "Grey Chino Pants",
-          price: "$110.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-grey-coat-beige-trousers-sits-stone-footsteps_8353-1157.jpg",
-          imageAlt: "light grey chinos slim fit",
-        },
-        {
-          id: "p5",
-          name: "Black Formal Shirt",
-          price: "$99.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-stylish-sexy-handsome-model-man-casual-cloth-lifestyle-street-glasses_158538-14657.jpg",
-          imageAlt: "premium black long sleeve shirt",
-        },
-        {
-          id: "p6",
-          name: "Classic Chino Trousers",
-          price: "$105.00",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-beige-tone-colored-pants_23-2150773385.jpg",
-          imageAlt: "navy classic chino trousers",
-        },
+          id: "p3",          name: "Slim Fit Linen Shirt",          price: "$95.00",          imageSrc: "http://img.b2bpic.net/free-photo/two-young-beautiful-smiling-hipster-female-trendy-summer-clothessexy-carefree-women-posing-street-near-white-wall-hat-positive-pure-models-having-fun-sunset_158538-24235.jpg",          imageAlt: "slim fit linen dress shirt"},
       ]}
-      title="Our Latest Collection"
-      description="Browse our curated selection of formal and casual wear designed for the modern individual."
+      title="Latest Collection"
+      description="A curation of timeless pieces for the minimalist wardrobe."
     />
   </div>
 
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardSixteen
-      animationType="slide-up"
+      animationType="depth-3d"
       textboxLayout="default"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       testimonials={[
         {
-          id: "t1",
-          name: "Ahmed Hassan",
-          role: "Architect",
-          company: "UrbanDesign",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-woman-having-happy-excited-smile-while-standing-fashionable-summer-clothes-enjoying-sale-prices-shopping-city-mall-style-fashion-consumerism-purchase-concept_273609-820.jpg",
-          imageAlt: "happy customer wearing shirt",
-        },
+          id: "t1",          name: "Ahmed Hassan",          role: "Architect",          company: "UrbanDesign",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/stylish-woman-having-happy-excited-smile-while-standing-fashionable-summer-clothes-enjoying-sale-prices-shopping-city-mall-style-fashion-consumerism-purchase-concept_273609-820.jpg"},
         {
-          id: "t2",
-          name: "Sarah Khalil",
-          role: "Manager",
-          company: "GrowthFirm",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg",
-          imageAlt: "confident man stylish pants",
-        },
+          id: "t2",          name: "Sarah Khalil",          role: "Manager",          company: "GrowthFirm",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-standing-office-by-window_1303-26998.jpg"},
         {
-          id: "t3",
-          name: "Youssef Ali",
-          role: "Designer",
-          company: "CreativeLab",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/people-having-dinner-luxurious-restaurants_23-2151081913.jpg",
-          imageAlt: "elegant customer fashion shoot",
-        },
-        {
-          id: "t4",
-          name: "Maha Saeed",
-          role: "Entrepreneur",
-          company: "StartupsHub",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-woman-having-online-meeting_23-2149116356.jpg",
-          imageAlt: "cheerful guy trendy clothing",
-        },
-        {
-          id: "t5",
-          name: "Khaled Omar",
-          role: "Consultant",
-          company: "BizSolution",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/fashion-woman-casual-summer-clothes_158538-10412.jpg",
-          imageAlt: "satisfied customer looking great",
-        },
+          id: "t3",          name: "Youssef Ali",          role: "Designer",          company: "CreativeLab",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/people-having-dinner-luxurious-restaurants_23-2151081913.jpg"},
       ]}
       kpiItems={[
-        {
-          value: "10k+",
-          label: "Orders Fulfilled",
-        },
-        {
-          value: "4.9/5",
-          label: "Average Rating",
-        },
-        {
-          value: "95%",
-          label: "Returning Clients",
-        },
+        { value: "10k+", label: "Orders Fulfilled" },
+        { value: "4.9/5", label: "Average Rating" },
+        { value: "95%", label: "Returning Clients" },
       ]}
-      title="Customer Success"
-      description="See why our customers trust us for their formal and daily wear needs."
+      title="Customer Perspectives"
+      description="Hear from our community about why they choose StyleVogue for their refined needs."
     />
   </div>
 
   <div id="social" data-section="social">
       <SocialProofOne
       textboxLayout="default"
-      useInvertedBackground={false}
-      names={[
-        "FashionDaily",
-        "UrbanWear",
-        "StyleTrends",
-        "ModernLuxe",
-        "CityChic",
-        "EliteApparel",
-        "TrendSetters",
-      ]}
-      title="Trusted by Industry Leaders"
-      description="Our clothing is worn by professionals and fashion-forward individuals across the globe."
+      useInvertedBackground={true}
+      names={["FashionDaily", "UrbanWear", "StyleTrends", "ModernLuxe", "CityChic"]}
+      title="Global Community"
+      description="Trusted by fashion-forward professionals worldwide."
     />
   </div>
 
   <div id="faq" data-section="faq">
       <FaqBase
       textboxLayout="default"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       faqs={[
         {
-          id: "q1",
-          title: "What is your return policy?",
-          content: "We offer a 30-day return policy for all items in original condition.",
-        },
+          id: "q1",          title: "Return Policy",          content: "We provide a seamless 30-day return process for all items in original condition."},
         {
-          id: "q2",
-          title: "How do I find my size?",
-          content: "Our website features a detailed size guide to help you choose the perfect fit.",
-        },
-        {
-          id: "q3",
-          title: "Do you ship internationally?",
-          content: "Yes, we ship our premium collection to over 50 countries worldwide.",
-        },
+          id: "q2",          title: "Sizing Guide",          content: "Explore our detailed measurements online to ensure a perfect, comfortable fit."},
       ]}
-      title="Frequently Asked Questions"
-      description="Need more information? Here are some answers to commonly asked questions."
-      faqsAnimation="slide-up"
+      title="Common Inquiries"
+      description="Questions addressed with care and clarity."
+      faqsAnimation="blur-reveal"
     />
   </div>
 
   <div id="contact" data-section="contact">
       <ContactCTA
-      useInvertedBackground={false}
-      background={{
-        variant: "plain",
-      }}
+      useInvertedBackground={true}
+      background={{ variant: "sparkles-gradient" }}
       tag="Contact Us"
-      title="Have Questions?"
-      description="Our team is here to assist you with any inquiries about our products or your order."
+      title="Stay Connected"
+      description="We are here to support your journey. Get in touch for guidance, feedback, or any inquiries."
       buttons={[
-        {
-          text: "Contact Support",
-          href: "mailto:support@stylevogue.com",
-        },
+        { text: "Contact Support", href: "mailto:support@stylevogue.com" },
       ]}
     />
   </div>
@@ -332,34 +175,9 @@ export default function LandingPage() {
       imageSrc="http://img.b2bpic.net/free-photo/unfocused-background-with-woman-clothing-store_1258-4.jpg"
       logoText="StyleVogue"
       columns={[
-        {
-          title: "Company",
-          items: [
-            {
-              label: "About Us",
-              href: "#about",
-            },
-            {
-              label: "Our Mission",
-              href: "#about",
-            },
-          ],
-        },
-        {
-          title: "Support",
-          items: [
-            {
-              label: "FAQ",
-              href: "#faq",
-            },
-            {
-              label: "Returns",
-              href: "#faq",
-            },
-          ],
-        },
+        { title: "Company", items: [{ label: "About", href: "#about" }] },
+        { title: "Support", items: [{ label: "Help", href: "#faq" }] },
       ]}
-      imageAlt="elegant clothing store interior"
     />
   </div>
       </ReactLenis>
